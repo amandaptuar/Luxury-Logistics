@@ -1,0 +1,638 @@
+Create a luxury but easy-to-use full-stack truck logistics marketplace web application named LOADLINK for Indian users.
+
+LOADLINK connects companies needing truck transport with truck drivers/owners across India.
+The platform must be simple enough for non-technical users (transporters, fleet owners, small businesses) while still looking like a premium ₹80,000+ SaaS product.
+
+The UI language, flow, and payment system must be optimized for Indian citizens.
+
+🎯 PLATFORM IDEA
+
+LOADLINK = Porter + Rapido + Zomato tracking for Trucks (India)
+
+Companies:
+
+find nearby trucks
+
+post load
+
+assign driver
+
+track delivery
+
+pay driver
+
+Drivers:
+
+go online
+
+get nearby loads
+
+accept job
+
+share live location
+
+receive payment
+
+🧱 TECH STACK
+
+Frontend:
+
+React.js
+
+Tailwind CSS
+
+Framer Motion
+
+React Router
+
+Axios
+
+i18next (Hindi/English)
+
+Google Maps India
+
+Socket.io client
+
+Backend:
+
+Node.js
+
+Express.js
+
+MongoDB
+
+Socket.io
+
+JWT Auth
+
+Cloudinary
+
+Razorpay (India payments)
+
+WhatsApp API
+
+🇮🇳 INDIA-FRIENDLY UX RULES
+
+IMPORTANT:
+
+Simple Hindi + English labels
+
+Large buttons
+
+Clear icons
+
+Minimal text
+
+Mobile-first
+
+One-click actions
+
+No complex forms
+
+Address auto-suggest (India)
+
+Truck types common in India
+
+₹ currency
+
+UPI / Bank payments
+
+🌐 LANGUAGE SYSTEM
+
+Languages:
+
+English
+
+Hindi (default option available)
+
+Example UI:
+
+Post Load → "लोड पोस्ट करें"
+Nearby Trucks → "पास के ट्रक"
+Accept Load → "लोड स्वीकार करें"
+Pay Driver → "ड्राइवर को भुगतान करें"
+
+Language toggle in navbar.
+
+🚚 INDIAN TRUCK TYPES
+
+Driver profile truck options:
+
+Tata Ace / Chota Hathi
+
+Pickup 1 Ton
+
+Pickup 2 Ton
+
+14 ft Truck
+
+17 ft Truck
+
+19 ft Truck
+
+22 ft Truck
+
+Trailer
+
+Container
+
+🗺️ GPS TRUCK SEARCH (RAPIDO-LIKE)
+
+Company opens map → sees:
+
+✔ Nearby trucks
+✔ Truck count
+✔ Truck type
+✔ Moving trucks
+
+Filter:
+
+capacity
+
+body type
+
+distance
+
+📦 LIVE LOAD TRACKING (ZOMATO-LIKE)
+
+Statuses:
+
+Driver assigned
+
+Pickup reached
+
+Loading started
+
+In transit
+
+Near destination
+
+Delivered
+
+Map shows:
+
+route
+
+truck icon
+
+ETA
+
+💬 WHATSAPP INDIA CONTACT
+
+Buttons:
+
+WhatsApp Driver (चैट करें)
+
+Call Driver (कॉल करें)
+
+Links:
+
+https://wa.me/
+<phone>
+tel:<phone>
+
+💳 INDIA PAYMENT SYSTEM
+
+Company can pay driver via:
+
+✔ UPI
+✔ Razorpay
+✔ Bank transfer
+✔ Wallet
+
+Payment types:
+
+Advance (आधा भुगतान)
+
+Full payment (पूरा भुगतान)
+
+Driver wallet:
+
+balance
+
+payment history
+
+withdraw to bank/UPI
+
+👨‍💼 COMPANY FEATURES
+
+Company can:
+
+Register/Login
+
+Create company profile
+
+Detect location
+
+See nearby trucks
+
+Post load:
+
+pickup
+
+drop
+
+weight
+
+material
+
+price
+
+Assign driver
+
+Track truck live
+
+WhatsApp driver
+
+Pay driver
+
+View transactions
+
+Load status:
+
+pending
+
+accepted
+
+in transit
+
+delivered
+
+paid
+
+🚚 DRIVER FEATURES
+
+Driver can:
+
+Register/Login
+
+Create profile
+
+Select truck type
+
+Upload RC / License
+
+Go Online/Offline
+
+Appear on map
+
+View nearby loads
+
+Accept load
+
+Navigate to pickup
+
+Update status
+
+Share GPS
+
+Wallet balance
+
+Earnings
+
+Withdraw to bank/UPI
+
+🛡️ ADMIN DASHBOARD
+
+Admin can:
+
+View all users
+
+Verify drivers
+
+Approve documents
+
+Monitor live trucks
+
+View loads
+
+View payments
+
+Adjust wallet
+
+Block users
+
+Analytics
+
+Panels:
+
+Users
+
+Drivers
+
+Companies
+
+Loads
+
+Payments
+
+Live Map
+
+Reports
+
+🧩 DATABASE MODELS
+
+User:
+
+role
+
+name
+
+phone
+
+email
+
+password
+
+language
+
+status
+
+CompanyProfile:
+
+userId
+
+companyName
+
+gst
+
+address
+
+DriverProfile:
+
+userId
+
+license
+
+truckType
+
+capacity
+
+verified
+
+availability
+
+bankDetails
+
+currentLocation
+
+Truck:
+
+driverId
+
+number
+
+type
+
+capacity
+
+Load:
+
+companyId
+
+pickup
+
+drop
+
+pickupLocation
+
+dropLocation
+
+weight
+
+material
+
+price
+
+status
+
+driverId
+
+paid
+
+advancePaid
+
+eta
+
+Tracking:
+
+loadId
+
+driverId
+
+location
+
+timestamp
+
+Transaction:
+
+loadId
+
+companyId
+
+driverId
+
+amount
+
+type
+
+status
+
+paymentId
+
+Wallet:
+
+driverId
+
+balance
+
+history
+
+📡 SOCKET LIVE GPS
+
+Driver sends location every 5–10 sec.
+
+Company/Admin sees:
+
+moving truck
+
+ETA
+
+status change
+
+📊 DASHBOARDS
+
+Company:
+
+nearby trucks map
+
+post load
+
+active loads
+
+tracking
+
+payments
+
+Driver:
+
+online toggle
+
+nearby loads
+
+active load
+
+wallet
+
+earnings
+
+Admin:
+
+users
+
+drivers
+
+loads
+
+payments
+
+live map
+
+🎨 UI STYLE
+
+Premium but simple:
+
+dark + orange
+
+big buttons
+
+Hindi labels
+
+map heavy
+
+glass cards
+
+rounded UI
+
+mobile first
+
+Font:
+
+Poppins
+
+📁 FOLDER STRUCTURE
+
+client/
+
+components/
+
+pages/
+
+dashboards/
+
+map/
+
+i18n/
+
+api/
+
+context/
+
+server/
+
+models/
+
+routes/
+
+controllers/
+
+sockets/
+
+middleware/
+
+🧪 API ROUTES
+
+Auth:
+
+POST /auth/register
+
+POST /auth/login
+
+Company:
+
+POST /load
+
+GET /loads
+
+POST /assign-driver
+
+POST /pay-driver
+
+Driver:
+
+POST /driver/profile
+
+POST /availability
+
+GET /nearby-loads
+
+POST /accept-load
+
+GPS:
+
+POST /location
+
+GET /nearby-trucks
+
+GET /track/:loadId
+
+Wallet:
+
+GET /wallet
+
+POST /withdraw
+
+Admin:
+
+GET /admin/users
+
+GET /admin/loads
+
+GET /admin/payments
+
+PATCH /admin/verify-driver
+
+🎯 FINAL PRODUCT
+
+LOADLINK India:
+
+Driver online →
+Company sees nearby trucks →
+Posts load →
+Driver accepts →
+Live GPS tracking →
+Delivery →
+UPI payment →
+Driver wallet →
+Withdraw
+
+✅ OUTPUT REQUIRED
+
+Generate full production MERN:
+
+✔ React frontend
+✔ Node backend
+✔ MongoDB
+✔ Razorpay
+✔ GPS map
+✔ Live tracking
+✔ Wallet
+✔ Admin panel
+✔ Hindi/English
+✔ WhatsApp
+✔ Premium UI
+✔ Commented code
+
+🚀 RESULT
+
+This prompt will generate a complete India-ready Uber-like truck logistics platform usable by transporters, truck owners, and companies across India.
